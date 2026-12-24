@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-26.04
     services:
       registry:
-        image: registry:3@sha256:5632e29d4a6e320ed59c1a137df0eb5180f5902d27f737f7ff0e337b5c4efa04
+        image: registry:3@sha256:b16f50434f3fc0f545c4b340b166b0d80f229c027859729bff1407396d006586
         ports:
           - '5000:5000'
     env:
